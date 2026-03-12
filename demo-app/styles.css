@@ -1,0 +1,100 @@
+/**
+* See: https://vite.dev/guide/features.html#css
+*      for features beyond normal CSS that are available to you.
+*
+* This CSS is meant for the demo-app only, and will not be included in the published assets for this library.
+*/
+
+:root {
+  --bg-top: #fff8ef;
+  --bg-bottom: #eef4ff;
+  --panel: #ffffffcc;
+  --panel-border: #e7ddcf;
+  --text: #25221c;
+  --muted: #5f584d;
+  --accent: #0c6b58;
+  --accent-strong: #0a594a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background: linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 860px;
+  margin: 2.5rem auto;
+  padding: 1.25rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 2.8vw, 2.35rem);
+}
+
+h2 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+p {
+  color: var(--muted);
+}
+
+p:has(button) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+button {
+  border: 1px solid #d5e6e0;
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  background: #f8fffc;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    transform 120ms ease;
+}
+
+button:hover {
+  border-color: #c0dbd2;
+  background: #f0fbf7;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+  background: #e6f6f0;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--panel-border);
+  border-radius: 12px;
+  background: var(--panel);
+  backdrop-filter: blur(1px);
+}
+
+li {
+  padding: 0.65rem 0.85rem;
+  border-top: 1px solid #f0e8dc;
+}
+
+li:first-child {
+  border-top: 0;
+}
